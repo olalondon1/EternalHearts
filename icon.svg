@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="night"><stop stop-color="#742453"/><stop offset=".67" stop-color="#271638"/><stop offset="1" stop-color="#0b1026"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff2cd"/><stop offset=".46" stop-color="#db9a81"/><stop offset="1" stop-color="#ffdec5"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#night)"/>
+<g stroke="url(#gold)" fill="none">
+<circle cx="512" cy="512" r="374" stroke-width="6"/>
+<circle cx="512" cy="512" r="356" stroke-width="2"/>
+<path stroke-width="37" d="M512 758C392 641 244 537 244 422C244 292 390 263 472 364L635 551C716 644 771 522 778 447C792 303 658 261 568 347L388 550C321 624 288 545 259 486M765 502Q730 562 542 731"/>
+</g>
+<g fill="#ffebc7">
+<path d="M512 91L534 170L590 188L534 205L512 278L490 205L434 188L490 170Z"/>
+<path d="M512 484L526 546L574 562L526 577L512 643L497 577L451 562L497 546Z"/>
+<path d="M512 805L525 857L567 870L525 883L512 937L499 883L457 870L499 857Z"/>
+<circle cx="175" cy="512" r="12"/><circle cx="849" cy="512" r="12"/>
+</g></svg>
